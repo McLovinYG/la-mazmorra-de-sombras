@@ -3,7 +3,7 @@
 > **Autor:** Yohaan Chavez Astochado  
 > **Ciclo y Centro:** 1º DAM — Desarrollo de Aplicaciones Multiplataforma (CCC Madrid, Curso 2026–2027)  
 > **Entorno Tecnológico:** MySQL Server 8.0+ (InnoDB, Stored Procedures, Triggers, Event Scheduler, JSON) · Unity Engine 2D (C#, Rigidbody2D, Canvas Pixel-Perfect, MySqlConnector)  
-> **Repositorio GitHub del Proyecto Completo (Unity 2D + SQL):** `https://github.com/TU_USUARIO/la-mazmorra-de-sombras` *(Nota: sustituye `TU_USUARIO` por tu usuario real de GitHub antes de exportar a PDF)*  
+> **Repositorio GitHub del Proyecto Completo (Unity 2D + SQL):** `https://github.com/McLovinYG/la-mazmorra-de-sombras`  
 > **Fecha de Versión:** Diciembre 2026
 
 ---
@@ -30,7 +30,7 @@ En la ingeniería del software profesional, el diseño del modelo de datos y de 
 | **3. Diseño del sistema** | Modelar el grafo relacional de 13 tablas, normalización en 3FN, índices de rendimiento, arquitectura de clases C# y protocolos de sincronización 2D/JSON. | Esquema EER de 13 tablas y Diagrama de Clases C# (Capítulo 3). |
 | **4. Implementación** | Codificar el DDL/DML, 8 Stored Procedures ACID, Trigger `tg_muerte_jugador`, Event `evt_regeneracion_pasiva`, generador procedural de sprites 16-bit y scripts de Unity 2D. | `Entregables/Script_BaseDeDatos.sql`, `Assets/Scripts/*.cs` y `Assets/Editor/*.cs`. |
 | **5. Validación y pruebas** | Verificar integridad referencial, transacciones `FOR UPDATE`, detección de SpeedHack, colisiones 2D, interacciones con `E` y manejo de excepciones de red. | Batería de pruebas SQL en `Script_BaseDeDatos.sql`, `MySqlDiagnosticsTool.cs` y matriz de casos de prueba (Sección 2.V). |
-| **6. Explotación** | Desplegar el esquema en MySQL Server local (`127.0.0.1:3306`), construir la escena `MazmorraSombras2D.unity` en 1 clic y ejecutar sesiones de juego reales. | Guía de despliegue en MySQL Workbench + menú `Mazmorra 2D > 1. Construir Escena 2D Completa`. **Repositorio GitHub del Proyecto Completo (Unity 2D + SQL):** `https://github.com/TU_USUARIO/la-mazmorra-de-sombras` *(recuerda sustituir `TU_USUARIO` antes de exportar a PDF)*. |
+| **6. Explotación** | Desplegar el esquema en MySQL Server local (`127.0.0.1:3306`), construir la escena `MazmorraSombras2D.unity` en 1 clic y ejecutar sesiones de juego reales. | Guía de despliegue en MySQL Workbench + menú `Mazmorra 2D > 1. Construir Escena 2D Completa`. **Repositorio GitHub del Proyecto Completo (Unity 2D + SQL):** `https://github.com/McLovinYG/la-mazmorra-de-sombras`. |
 | **7. Mantenimiento** | Evolucionar el sistema corrigiendo incidencias reales y añadiendo mejoras iterativas sin romper el contrato SQL. | Registro de refactorizaciones: migración a 2D Top-Down de 8 salas, bloqueo físico de puertas hasta pulsar `E` (`RoomDoor2D.cs`), prevención del Error 1442 en `tg_muerte_jugador`, formato numérico invariante (`CultureInfo.InvariantCulture`) en JSON, *input buffering* (`0.18 s`), Dash con invulnerabilidad y animaciones de daño (`DamageFeedback2D.cs`). |
 
 ### 1.2. Formulario Guía de Análisis de Requisitos y Diseño
